@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.streamlit/secrets.toml
+storage/uploads/*
+storage/reports/*
+storage/*.json
+!.gitkeep
+*.log
